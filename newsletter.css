@@ -1,0 +1,16 @@
+.newsletter-card{box-sizing:border-box;background:var(--paper,#f5f2e9);color:var(--ink,#26352d);border:1px solid var(--line,#d7d9cd);border-radius:5px;padding:24px;font-family:var(--sans,system-ui);line-height:1.55}
+.newsletter-card h2{font:400 26px/1.2 var(--serif,Georgia);letter-spacing:-.5px;margin:0 28px 12px 0}
+.newsletter-card p{font-size:13px;color:var(--muted,#606b62);margin:10px 0}
+.newsletter-inline{margin:36px 0 24px;clear:both}
+.newsletter-popup{position:fixed;z-index:1000;right:22px;bottom:22px;width:min(390px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;box-shadow:0 8px 36px #16231c26}
+.newsletter-close{position:absolute;top:10px;right:10px;background:transparent;border:0;color:inherit;width:36px;height:36px;cursor:pointer;font:24px/1 system-ui}
+.newsletter-close:focus-visible,.newsletter-card input:focus-visible,.newsletter-card button:focus-visible{outline:3px solid var(--accent,#8d422d);outline-offset:3px}
+.newsletter-card[hidden]{display:none!important}.newsletter-frame{width:100%;border:0;display:block;min-height:160px;height:240px;background:transparent}
+.newsletter-preview label{display:block;font-size:13px;margin-bottom:6px}.newsletter-preview input{box-sizing:border-box;border:1px solid #606b62;border-radius:3px;background:#fff;color:#26352d;padding:12px;width:100%;font:16px system-ui}
+.newsletter-preview button{background:#26352d;color:#fff;border:0;border-radius:3px;font:14px system-ui;padding:12px 18px;margin-top:10px;cursor:pointer}
+@media(max-width:600px){.newsletter-popup{right:16px;bottom:16px;padding:20px;width:calc(100% - 32px)}.newsletter-card h2{font-size:24px}.newsletter-inline{padding:20px}}
+@media(prefers-reduced-motion:no-preference){.newsletter-popup{animation:newsletter-arrive .2s ease-out}@keyframes newsletter-arrive{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}}
+
+.newsletter-card .newsletter-offer{font-size:15px;color:var(--ink,#26352d)}.newsletter-card .newsletter-joke{font-size:12px;font-style:italic}
+
+.newsletter-home{width:min(740px,calc(100% - 80px));margin:48px auto 24px;padding:28px 32px}.newsletter-home h2{margin-right:0}@media(max-width:620px){.newsletter-home{width:calc(100% - 40px);margin:32px auto 16px;padding:20px}}

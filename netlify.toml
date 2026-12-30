@@ -1,3 +1,15 @@
+[[redirects]]
+  from = "/drafts/the-power-of-the-word/"
+  to = "https://phillipsperry.com/articles/the-power-of-the-word/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/draft-the-power-of-the-word.html"
+  to = "https://phillipsperry.com/articles/the-power-of-the-word/"
+  status = 301
+  force = true
+
 
 [[redirects]]
   from = "/drafts/something-good-from-something-imperfect/"
@@ -84,3 +96,14 @@
   for = "/stats.html"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow, noarchive"
+
+[[headers]]
+  for = "/feed.xml"
+  [headers.values]
+    Content-Type = "application/rss+xml; charset=utf-8"
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/newsletter-form.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
